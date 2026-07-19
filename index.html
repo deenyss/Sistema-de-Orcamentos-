@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Gerador de Orçamentos - Samsung</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="topo-preto">
+        <img src="https://www.sfriarcondicionado.com.br/wp-content/uploads/2024/09/Codigo-Erro-Samsung.png" alt="Samsung Logo" class="logo-site">
+        <p>SMART CENTER</p>
+    </header>
+
+    <h2 class="topo2">Gerador de Orçamentos</h2>
+    
+    <h3 class="topo2">Dados do Aparelho e Orçamento</h3>
+    <div class="formulario-grid">
+        <div class="campo">
+            <label>Código do modelo: </label>
+            <input type="text" id="sku">
+        </div>
+        <div class="campo">
+            <label>IMEI / Serial: </label>
+            <input type="text" id="imei">
+        </div>
+        <div class="campo">
+            <label>Numero da OS: </label>
+            <input type="number" id="os">
+        </div>
+        <div class="campo">
+            <label>Validade do orçamento: </label>
+            <input type="date" id="validade">
+        </div>
+    </div>
+
+    <h3 class="topo2">Peças Necessárias</h3>
+    <div id="container-pecas">
+        <div class="item-peca formulario-grid" style="border: 1px solid #ddd; padding: 15px; border-radius: 8px; margin-bottom: 15px; background-color: #f9f9f9;">
+            <div class="campo"><label>Peça: </label><input type="text" class="peca-nome"></div>
+            <div class="campo"><label>Código da peça: </label><input type="text" class="peca-codigo"></div>
+            <div class="campo"><label>Valor da peça PIX (R$): </label><input type="number" class="peca-avista"></div>
+            <div class="campo"><label>Valor da peça parcelado (R$): </label><input type="number" class="peca-parcelado"></div>
+            <div class="campo"><label>Quantidade de parcelas: </label><input type="number" id="parcelas"></div>
+        </div>
+    </div>
+
+    <div class="botaogerar">
+        <button onclick="adicionarPeca()" style="background-color: #555; margin-bottom: 20px;">+ Adicionar Outra Peça</button>
+    </div>
+
+    <div class="botaogerar">
+        <button onclick="gerarOrcamento()">Gerar Orçamento</button>
+    </div>
+
+    <script src="orcamento.js"></script>
+</body>
+</html>
