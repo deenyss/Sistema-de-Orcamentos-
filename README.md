@@ -12,7 +12,7 @@ Um sistema web prático e leve para geração e impressão de orçamentos técni
 
 <p align="center">
   <img
-    src="./assets/gerador-orcamentos.png"
+    src="https://cdn.discordapp.com/attachments/987774595622907938/1528411154878304386/F84F7E02-8632-452C-A66D-4C043153EF2E.png?ex=6a5e334f&is=6a5ce1cf&hm=3b283eefec14ddbf40f34d7cf9efcb305c4ddbccb9d02d579633e52531789892&"
     alt="Tela do Gerador de Orçamentos"
     width="100%"
   />
@@ -35,7 +35,7 @@ Um sistema web prático e leve para geração e impressão de orçamentos técni
 
 <p align="center">
   <img
-    src="./assets/orcamento-gerado.png"
+    src="https://cdn.discordapp.com/attachments/987774595622907938/1528411438081769615/1438A314-BA5D-4791-9E30-F72DC9B80BE6.png?ex=6a5e3393&is=6a5ce213&hm=6de49ded4015212b1242d3bf043054ae15d8a6187c946053fc2df9a4a45d94de&"
     alt="Visualização do orçamento gerado para impressão"
     width="100%"
   />
